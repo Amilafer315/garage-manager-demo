@@ -147,10 +147,10 @@ export default function Sidebar() {
           <motion.div initial={{ opacity: 0, x: -14 }} animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.4, delay: 0.35 }}>
             <div className="text-[28px] font-black leading-none tracking-tight" style={{ color: '#EFF3F8' }}>
-              අසංක
+              Demo
             </div>
             <div className="text-[17px] font-bold mt-0.5 leading-none" style={{ color: '#F59E0B' }}>
-              මෝටර්ස්
+              Motors
             </div>
             <div className="text-[9px] font-semibold mt-1.5 uppercase tracking-[2px]" style={{ color: '#2A3A50' }}>
               Tri-Wheel &amp; Bike Service

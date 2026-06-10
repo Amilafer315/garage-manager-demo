@@ -33,7 +33,7 @@ export default function Header({ title, subtitle, breadcrumb, onAdd, addLabel, e
       <div className="min-w-0 flex-1 mr-3">
         {breadcrumb && (
           <div className="hidden sm:flex items-center gap-1.5 mb-1">
-            <span className="text-[10.5px] font-medium" style={{ color: '#1E2A3D' }}>Asanka Motors</span>
+            <span className="text-[10.5px] font-medium" style={{ color: '#1E2A3D' }}>Demo Motors</span>
             <ChevronRight size={10} color="#1E2A3D" />
             <span className="text-[10.5px] font-semibold" style={{ color: '#3E4E63' }}>{breadcrumb}</span>
           </div>

@@ -31,7 +31,7 @@ function buildConfirmationMessage(d: AppointmentDetails): string {
 
   if (d.language === 'si') {
     return (
-      `✅ *අසංක මෝටර්ස් — Appointment Confirm* 🔧\n\n` +
+      `✅ *ඩෙමෝ මෝටර්ස් — Appointment Confirm* 🔧\n\n` +
       `👤 ${d.customerName}\n` +
       `🚗 ${d.plate}\n` +
       `🔧 ${d.serviceName}\n` +
@@ -39,12 +39,12 @@ function buildConfirmationMessage(d: AppointmentDetails): string {
       `🕐 ${timeStr}\n` +
       `⏱ Ready by: ${d.estimatedReady}\n` +
       `🔖 Ref: #${d.refCode}\n\n` +
-      `_ස්තූතියි! Asanka Motors_`
+      `_ස්තූතියි! Demo Motors_`
     );
   }
 
   return (
-    `✅ *Asanka Motors — Appointment Confirmed* 🔧\n\n` +
+    `✅ *Demo Motors — Appointment Confirmed* 🔧\n\n` +
     `👤 ${d.customerName}\n` +
     `🚗 ${d.plate}\n` +
     `🔧 ${d.serviceName}\n` +
@@ -52,7 +52,7 @@ function buildConfirmationMessage(d: AppointmentDetails): string {
     `🕐 ${timeStr}\n` +
     `⏱ Ready by: ${d.estimatedReady}\n` +
     `🔖 Ref: #${d.refCode}\n\n` +
-    `_Thank you! Asanka Motors_`
+    `_Thank you! Demo Motors_`
   );
 }
 
@@ -62,11 +62,11 @@ function buildReminderMessage(d: AppointmentDetails, hoursAhead: number): string
   });
   if (d.language === 'si') {
     return hoursAhead === 24
-      ? `⏰ *Reminder:* හෙට ${timeStr} Asanka Motors! 🔧 Ref: #${d.refCode}`
+      ? `⏰ *Reminder:* හෙට ${timeStr} Demo Motors! 🔧 Ref: #${d.refCode}`
       : `⏰ *1 Hour Reminder:* ඔබේ appointment ${timeStr}! 🔧 ${d.plate}`;
   }
   return hoursAhead === 24
-    ? `⏰ *Reminder:* Tomorrow ${timeStr} at Asanka Motors! 🔧 Ref: #${d.refCode}`
+    ? `⏰ *Reminder:* Tomorrow ${timeStr} at Demo Motors! 🔧 Ref: #${d.refCode}`
     : `⏰ *1 Hour Reminder:* Your appointment is at ${timeStr}! 🔧 ${d.plate}`;
 }
 

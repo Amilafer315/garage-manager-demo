@@ -10,13 +10,13 @@ CREATE TABLE IF NOT EXISTS garage_settings (
 );
 -- Seed default settings
 INSERT INTO garage_settings (key, value) VALUES
-  ('garage_name',           'Asanka Motors'),
-  ('garage_name_si',        'අසංක මෝටර්ස්'),
+  ('garage_name',           'Demo Motors'),
+  ('garage_name_si',        'ඩෙමෝ මෝටර්ස්'),
   ('tagline',               'Three-Wheeler & Motorcycle Service'),
   ('address',               'Colombo, Sri Lanka'),
   ('phone',                 '011-XXX-XXXX'),
-  ('email',                 'info@asankamotors.lk'),
-  ('website',               'www.asankamotors.lk'),
+  ('email',                 'info@example.com'),
+  ('website',               'www.demomotors.example.com'),
   ('tax_rate',              '0'),
   ('currency',              'Rs.'),
   ('invoice_prefix',        'INV'),

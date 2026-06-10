@@ -173,12 +173,12 @@ export default function Settings() {
                           <div className="flex items-center gap-2">
                             <Building2 size={14} color="#3E4E63" className="flex-shrink-0" />
                             <input className="input flex-1" value={form.garage_name} onChange={set('garage_name')}
-                              placeholder="Asanka Motors" />
+                              placeholder="Demo Motors" />
                           </div>
                         </FieldRow>
                         <FieldRow label={T.garageNameSi} sub="සිංහල නම ඉන්වොයිසියේ">
                           <input className="input" value={form.garage_name_si} onChange={set('garage_name_si')}
-                            placeholder="අසංක මෝටර්ස්" />
+                            placeholder="ඩෙමෝ මෝටර්ස්" />
                         </FieldRow>
                         <FieldRow label={T.tagline}>
                           <input className="input" value={form.tagline} onChange={set('tagline')}
@@ -202,14 +202,14 @@ export default function Settings() {
                           <div className="flex items-center gap-2">
                             <Mail size={14} color="#3E4E63" className="flex-shrink-0" />
                             <input className="input flex-1" type="email" value={form.email} onChange={set('email')}
-                              placeholder="info@asankamotors.lk" />
+                              placeholder="info@example.com" />
                           </div>
                         </FieldRow>
                         <FieldRow label={T.website}>
                           <div className="flex items-center gap-2">
                             <Globe size={14} color="#3E4E63" className="flex-shrink-0" />
                             <input className="input flex-1" value={form.website} onChange={set('website')}
-                              placeholder="www.asankamotors.lk" />
+                              placeholder="www.demomotors.example.com" />
                           </div>
                         </FieldRow>
                       </div>
@@ -356,7 +356,7 @@ export default function Settings() {
                             <Wrench size={30} color="#050810" strokeWidth={2.5} />
                           </div>
                           <div>
-                            <p className="text-[22px] font-black" style={{ color: '#EFF3F8' }}>{form.garage_name || 'Asanka Motors'}</p>
+                            <p className="text-[22px] font-black" style={{ color: '#EFF3F8' }}>{form.garage_name || 'Demo Motors'}</p>
                             <p className="text-[13px]" style={{ color: '#F59E0B' }}>{form.tagline || 'Three-Wheeler & Motorcycle Service'}</p>
                             <p className="text-[11px] mt-1" style={{ color: '#3E4E63' }}>{form.address}</p>
                           </div>
@@ -364,10 +364,10 @@ export default function Settings() {
 
                         {[
                           { label: T.systemVersion, value: 'v2.0.0 (2026)' },
-                          { label: 'Tech Stack', value: 'React 18 + TypeScript + Node.js + PostgreSQL 17' },
-                          { label: 'Database', value: 'PostgreSQL 17 (Local)' },
-                          { label: 'API', value: 'http://localhost:3001' },
-                          { label: 'Frontend', value: 'http://localhost:5174' },
+                          { label: 'Tech Stack', value: 'React 19 + TypeScript + Vite 8' },
+                          { label: 'Styling', value: 'Tailwind CSS v4 + Framer Motion' },
+                          { label: 'Charts', value: 'Recharts' },
+                          { label: 'Mode', value: 'Frontend Demo (No backend required)' },
                         ].map(row => (
                           <div key={row.label} className="flex items-center justify-between py-3"
                             style={{ borderBottom: '1px solid rgba(255,255,255,0.04)' }}>

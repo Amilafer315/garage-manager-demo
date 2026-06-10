@@ -35,7 +35,7 @@ app.use(cors({
     if (!origin) return cb(null, true);
     const allowed =
       allowedOrigins.some(o => origin === o) ||
-      /^https:\/\/asanka-motors(-[a-z0-9]+)?\.vercel\.app$/.test(origin);
+      /^https:\/\/garage-manager-demo(-[a-z0-9]+)?\.vercel\.app$/.test(origin);
     if (allowed) return cb(null, true);
     cb(new Error('Not allowed by CORS'));
   },
@@ -47,7 +47,7 @@ app.use(express.urlencoded({ extended: true }));
 
 // ─── HEALTH CHECK ─────────────────────────────────────────────────────────────
 app.get('/health', (_req, res) => {
-  res.json({ status: 'ok', time: new Date().toISOString(), service: 'Asanka Motors API v2' });
+  res.json({ status: 'ok', time: new Date().toISOString(), service: 'Demo Motors API v2' });
 });
 
 // ─── API ROUTES ───────────────────────────────────────────────────────────────

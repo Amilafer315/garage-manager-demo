@@ -34,10 +34,10 @@ export default function MobileTopBar() {
         </div>
         <div>
           <div className="font-black leading-none" style={{ fontSize: 15, color: '#EFF3F8' }}>
-            අසංක
+            Demo
           </div>
           <div className="font-bold leading-none mt-0.5" style={{ fontSize: 10.5, color: '#F59E0B' }}>
-            මෝටර්ස්
+            Motors
           </div>
         </div>
       </div>

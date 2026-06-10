@@ -109,7 +109,17 @@ export default function Appointments() {
       const services = await svcApiStatic.list();
       const svc = services.find(s => s.name_en === form.service) ?? services[0];
       const scheduledAt = `${form.date}T${form.time}:00+05:30`;
-      await apptApi.create({ customerId: cust.id, vehicleId: veh.id, serviceId: svc.id, scheduledAt, notes: form.notes || undefined });
+      await apptApi.create({
+        customerId: cust.id, vehicleId: veh.id, serviceId: svc.id, scheduledAt, notes: form.notes || undefined,
+        customerName: form.customerName,
+        phone: form.phone,
+        vehicle: form.vehicle,
+        plate: form.plate,
+        service: form.service,
+        mechanic: form.mechanic || mechList[0]?.name || '',
+        date: form.date,
+        time: form.time,
+      });
       setShowModal(false);
       setForm({ ...EMPTY_FORM, mechanic: mechList[0]?.name ?? '' });
       toast.success(`Appointment booked for ${form.customerName}`);

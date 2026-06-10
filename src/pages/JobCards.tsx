@@ -114,7 +114,17 @@ export default function JobCards() {
         plate: form.plate, make: vparts[0] ?? '', model: vparts.slice(1).join(' ') || '',
       }) as any;
       const mechObj = mechList.find(m => m.name === form.mechanic);
-      await jcApi.create({ customerId: cust.id, vehicleId: veh.id, mechanicId: mechObj?.id, description: form.description });
+      await jcApi.create({
+        customerId: cust.id, vehicleId: veh.id, mechanicId: mechObj?.id,
+        description: form.description,
+        customerName: form.customerName,
+        phone: form.phone,
+        vehicle: form.vehicle,
+        plate: form.plate,
+        mechanic: form.mechanic || mechList[0]?.name || '',
+        service: form.service,
+        labour: form.labour,
+      });
       setShowModal(false);
       setForm(EMPTY_FORM);
       toast.success(`Job card created for ${form.customerName}`);
@@ -188,8 +198,12 @@ export default function JobCards() {
         { description: 'Labour', quantity: 1, unitPrice: job.labour },
       ];
       await invoicesApi.create({
-        jobCardId: job.id, customerId: job.customerId, vehicleId: (job as any).vehicleId ?? '',
+        jobCardId: job.id, customerId: job.customerId, vehicleId: '',
         items, subtotal: job.totalCost,
+        customerName: job.customerName,
+        vehicle: job.vehicle,
+        plate: job.plate,
+        labour: job.labour,
       });
       toast.success('Invoice created');
       refresh();

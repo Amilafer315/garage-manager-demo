@@ -32,8 +32,8 @@ const TTS_LANG: Record<Lang, string> = {
 // ─── Prompt scripts ───────────────────────────────────
 const PROMPTS: Record<string, Record<Lang, string>> = {
   greeting: {
-    si: 'ආයුබෝවන්! අසංක මෝටර්ස් ට ඔබ ඇමතීම ගැන ස්තූතියි.',
-    en: 'Welcome to Asanka Motors! Thank you for calling.',
+    si: 'ආයුබෝවන්! ඩෙමෝ මෝටර්ස් ට ඔබ ඇමතීම ගැන ස්තූතියි.',
+    en: 'Welcome to Demo Motors! Thank you for calling.',
     ta: 'வணக்கம்! அசங்க மோட்டார்ஸை அழைத்தமைக்கு நன்றி.',
   },
   selectLang: {
@@ -42,7 +42,7 @@ const PROMPTS: Record<string, Record<Lang, string>> = {
     ta: 'சிங்களத்திற்கு 1 அழுத்தவும். English-க்கு 2 அழுத்தவும். தமிழுக்கு 3 அழுத்தவும்.',
   },
   isRegistered: {
-    si: 'ඔබ අසංක මෝටර්ස් හි ලියාපදිංචි ගනුදෙනුකරුවෙක්ද? ඔව් නම් 1, නැහැ නම් 2.',
+    si: 'ඔබ ඩෙමෝ මෝටර්ස් හි ලියාපදිංචි ගනුදෙනුකරුවෙක්ද? ඔව් නම් 1, නැහැ නම් 2.',
     en: 'Are you a registered customer? Press 1 for Yes, press 2 for No.',
     ta: 'நீங்கள் பதிவு செய்த வாடிக்கையாளரா? ஆம் எனில் 1, இல்லை எனில் 2.',
   },
@@ -102,13 +102,13 @@ const PROMPTS: Record<string, Record<Lang, string>> = {
     ta: 'மன்னிப்பு. தற்போது slot கிடைக்கவில்லை. நேரடியாக அழைக்கவும். நன்றி!',
   },
   confirmed: {
-    si: 'ඔබේ appointment confirm කෙරිණි! WhatsApp සහ SMS ඔස්සේ details ලැබෙනු ඇත. ස්තූතියි! Asanka Motors.',
-    en: 'Your appointment is confirmed! You will receive details via WhatsApp and SMS. Thank you! Asanka Motors.',
+    si: 'ඔබේ appointment confirm කෙරිණි! WhatsApp සහ SMS ඔස්සේ details ලැබෙනු ඇත. ස්තූතියි! Demo Motors.',
+    en: 'Your appointment is confirmed! You will receive details via WhatsApp and SMS. Thank you! Demo Motors.',
     ta: 'உங்கள் appointment உறுதிப்படுத்தப்பட்டது! WhatsApp மற்றும் SMS மூலம் விவரங்கள் வரும். நன்றி!',
   },
   goodbye: {
-    si: 'ස්තූතියි! Asanka Motors ට ඔබව සේවා කිරීමට සතුටු වෙමු.',
-    en: 'Thank you! Asanka Motors looks forward to serving you.',
+    si: 'ස්තූතියි! Demo Motors ට ඔබව සේවා කිරීමට සතුටු වෙමු.',
+    en: 'Thank you! Demo Motors looks forward to serving you.',
     ta: 'நன்றி! அசங்க மோட்டார்ஸ் உங்களுக்கு சேவை செய்ய மகிழ்ச்சியடைகிறோம்.',
   },
 };
